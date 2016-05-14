@@ -7,3 +7,7 @@ This is the main page of the dhis-server-utils wiki:
 ### Utils
 
 * [[Composite Scores]]
+
+### Historical Executions
+
+* [[Composite scores recalcs]]
