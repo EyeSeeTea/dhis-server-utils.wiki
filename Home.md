@@ -1,5 +1,3 @@
-This is the main page of the dhis-server-utils wiki:
-
 ### Architecture
 
 * [[Architecture description]]
@@ -8,6 +6,6 @@ This is the main page of the dhis-server-utils wiki:
 
 * [[Composite Scores]]
 
-### Historical Executions
+### Execution Logs
 
 * [[Composite scores recalcs]]
